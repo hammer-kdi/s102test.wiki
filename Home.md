@@ -1,1 +1,1 @@
-Welcome to the s102test wiki!
+Welcome to the S-102 project. 
